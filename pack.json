@@ -1,0 +1,19 @@
+{
+  "name": "rigJolt",
+  "url": "https://github.com/rigkid/rigJolt.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Jolt Physics leaf. Registers JoltBackend with rigPhysics.",
+  "dependencies": [
+    {
+      "name": "rigPhysics",
+      "url": "https://github.com/rigkid/rigPhysics.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}
