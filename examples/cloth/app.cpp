@@ -10,6 +10,7 @@
 #include "CSimCloth.h"
 #include "CTransform.h"
 #include "rig.h"
+#include "rig3D.h"
 #include "rigComponent.h"
 #include "rigImGui.h"
 #include "rigJolt.h"
@@ -51,6 +52,7 @@ void ClothApp::setup() {
 	packs->registerPack<rigkit::rigPhysics>();
 	packs->registerPack<rigkit::rigJolt>();
 	packs->registerPack<rigkit::rigSystems>();
+	packs->registerPack<rigkit::rig3D>();
 	packs->registerPack<rigkit::rigRender3D>();
 	if (m_shotPath.empty()) {
 		packs->registerPack<rigkit::rigImGui>();
